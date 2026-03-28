@@ -34,7 +34,7 @@ The React client fully implements the todo lifecycle:
 The implementation follows React best practices including:
 - Functional components with hooks
 - Proper error boundary handling via error states
-- Optimistic state updates with fallback
+- Await-based state updates after API response
 - Dependency management and cleanup
 - Type-safe component props with separate `.types.ts` files
 

@@ -4,7 +4,3 @@ export interface Todo {
   completed: boolean;
   createdAt: string;
 }
-
-export interface ApiError {
-  message: string;
-}

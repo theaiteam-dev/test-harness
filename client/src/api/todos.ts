@@ -9,8 +9,8 @@ async function parseErrorResponse(response: Response): Promise<string> {
   }
 }
 
-export async function fetchTodos(): Promise<Todo[]> {
-  const response = await fetch("/api/todos");
+export async function fetchTodos(signal?: AbortSignal): Promise<Todo[]> {
+  const response = await fetch("/api/todos", { signal });
   if (!response.ok) {
     const message = await parseErrorResponse(response);
     throw new Error(message);
@@ -35,7 +35,7 @@ export async function updateTodo(
   id: string,
   changes: Partial<Pick<Todo, "title" | "completed">>
 ): Promise<Todo> {
-  const response = await fetch(`/api/todos/${id}`, {
+  const response = await fetch(`/api/todos/${encodeURIComponent(id)}`, {
     method: "PATCH",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(changes),
@@ -48,7 +48,7 @@ export async function updateTodo(
 }
 
 export async function deleteTodo(id: string): Promise<void> {
-  const response = await fetch(`/api/todos/${id}`, {
+  const response = await fetch(`/api/todos/${encodeURIComponent(id)}`, {
     method: "DELETE",
   });
   if (!response.ok) {

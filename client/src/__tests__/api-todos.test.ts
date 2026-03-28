@@ -22,7 +22,7 @@ describe('fetchTodos', () => {
 
     const result = await fetchTodos();
     expect(result).toEqual([mockTodo]);
-    expect(fetch).toHaveBeenCalledWith('/api/todos');
+    expect(fetch).toHaveBeenCalledWith('/api/todos', { signal: undefined });
   });
 
   it('should throw when the API returns a non-2xx status', async () => {

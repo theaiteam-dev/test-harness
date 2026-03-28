@@ -50,7 +50,7 @@ describe('useTodos', () => {
 
     await waitFor(() => expect(result.current.loading).toBe(false));
 
-    expect(result.current.error).toBeTruthy();
+    expect(result.current.error).toBe('Network error');
     expect(result.current.todos).toEqual([]);
   });
 
@@ -123,6 +123,6 @@ describe('useTodos', () => {
       await result.current.addTodo('New todo');
     });
 
-    expect(result.current.error).toBeTruthy();
+    expect(result.current.error).toBe('Server error');
   });
 });

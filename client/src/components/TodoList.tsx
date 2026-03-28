@@ -5,13 +5,13 @@ export function TodoList({ todos, error, onToggle, onEdit, onDelete }: TodoListP
   return (
     <div>
       {error && (
-        <div role="alert">{error}</div>
+        <div role="alert" className="border border-black bg-gray-50 px-4 py-3 mb-4 text-sm">{error}</div>
       )}
 
       {todos.length === 0 ? (
-        <p>No todos yet...</p>
+        <p className="text-center py-8 text-gray-500">No todos yet...</p>
       ) : (
-        <ul>
+        <ul className="divide-y divide-gray-200">
           {todos.map((todo) => (
             <li key={todo.id}>
               <TodoItem
