@@ -1,0 +1,12 @@
+{
+  "packageManager": "bun",
+  "devServer": null,
+  "precheck": ["unit", "typecheck"],
+  "postcheck": ["unit", "typecheck"],
+  "checks": {
+    "lint": null,
+    "unit": "bun run test",
+    "typecheck": "bun run typecheck",
+    "e2e": null
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "env": {
+    "ATEAM_API_URL": "http://localhost:5566"
+  }
+}
