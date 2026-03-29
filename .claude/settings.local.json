@@ -5,50 +5,5 @@
     "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1",
     "ATEAM_TEAMMATE_MODE": "auto"
   },
-  "hooks": {
-    "PostToolUse": [
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "node /home/josh/Code/TheAITeam/the-ai-team-plugin/scripts/hooks/observe-post-tool-use.js"
-          }
-        ]
-      }
-    ],
-    "PreToolUse": [
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "node /home/josh/Code/TheAITeam/the-ai-team-plugin/scripts/hooks/observe-pre-tool-use.js"
-          }
-        ]
-      }
-    ],
-    "SubagentStop": [
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "node /home/josh/Code/TheAITeam/the-ai-team-plugin/scripts/hooks/observe-subagent.js"
-          }
-        ]
-      }
-    ],
-    "Stop": [
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "node /home/josh/Code/TheAITeam/the-ai-team-plugin/scripts/hooks/observe-stop.js"
-          }
-        ]
-      }
-    ]
-  }
+  "hooks": {}
 }
