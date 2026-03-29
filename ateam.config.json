@@ -2,8 +2,8 @@
   "packageManager": "bun",
   "checks": {
     "lint": null,
-    "unit": "bun run test",
-    "typecheck": "bun run typecheck",
+    "unit": "bun run test && cd client && bun run test",
+    "typecheck": "bun run typecheck && cd client && bun run typecheck",
     "e2e": null
   },
   "precheck": ["unit", "typecheck"],
