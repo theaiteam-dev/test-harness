@@ -3,7 +3,7 @@
     "ATEAM_PROJECT_ID": "test-harness",
     "ATEAM_API_URL": "http://localhost:5566",
     "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1",
-    "ATEAM_TEAMMATE_MODE": "auto"
+    "ATEAM_TEAMMATE_MODE": "in-process"
   },
   "hooks": {}
 }
