@@ -27,6 +27,8 @@ The test harness exposes a fully functional todo CRUD API, but there is no visua
 
 ## 3. Requirements
 
+The app consists of an app shell containing a create todo form, a list of todo items with an empty state when none exist, and an error banner for surfacing API failures.
+
 ### Functional Requirements
 
 1. The app shall display all todos from `GET /api/todos` in a list on load.
@@ -38,12 +40,19 @@ The test harness exposes a fully functional todo CRUD API, but there is no visua
 7. The app shall display an empty state message when no todos exist.
 8. The app shall show visual feedback for API errors (e.g. failed create, failed delete).
 
+### Tooling
+
+- **Build/dev server:** Vite with the React plugin
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **Tests:** Vitest with React Testing Library, including `user-event` for interaction tests
+- **Dev proxy:** Vite configured to proxy `/api` to `http://localhost:3333`
+
 ### Non-Functional Requirements
 
-1. The app shall be a plain React SPA bootstrapped with Vite — no additional frameworks or routers.
-2. The app shall use Tailwind CSS with a strictly black-and-white color palette.
+1. The app shall be a plain React SPA — no additional frameworks or routers beyond the stack above.
+2. The visual design shall be strictly black and white: pure black and pure white as the only colors, with no gray shades or tinted neutrals. Visual hierarchy should come from weight, spacing, and border thickness rather than color variation. Borders, text, and backgrounds all draw from the same two values.
 3. The design shall look clean and professional — clear typography, appropriate spacing, and minimal visual noise.
-4. The Vite dev server shall proxy `/api` requests to the Hono server on port 3333.
 
 ### Edge Cases & Error States
 
